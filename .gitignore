@@ -1,0 +1,27 @@
+*.iml
+.idea/
+.gradle/
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名：证书和密码永远不进仓库
+keys/
+*.jks
+*.keystore
+keystore.properties
+
+# 本地产物：APK、截图、UI dump（里面有真实的聊天内容）
+dist/
+screenshots/
+*.apk
+
+# 记忆索引：保存了私人对话的摘要，不能公开
+.memsearch/
+
+# 开发日志：记录了私人使用细节，公开发布时不带
+log.md
+
+.DS_Store

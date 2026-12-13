@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+        包围盒严格 x 34..74、y 36..72，中心 = (54,54)。
+        注意左下圆角必须从 (42,62) 起弧到 (34,54)，少了这一段左边界会跑到 26，整体左偏。
+    -->
+    <path
+        android:fillColor="#7FB4E8"
+        android:pathData="M42,36 h24 a8,8 0 0 1 8,8 v10 a8,8 0 0 1 -8,8 h-8 l-8,10 l-8,-10 a8,8 0 0 1 -8,-8 v-10 a8,8 0 0 1 8,-8 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,48 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,48 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+</vector>

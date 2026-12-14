@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Android 10+ 会在手势条（或三键导航）后面自动加一层「对比度遮罩」，
+        浅色主题下就是那条很显眼的白色横带。
+        app 自己是 edge-to-edge 绘制壁纸的，这层遮罩不需要，关掉。
+    -->
+    <style name="Theme.WhisperChat" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+</resources>
